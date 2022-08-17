@@ -4,3 +4,4 @@
 
 Welcome to the W.I.P Java Applet Viewer wiki!
 ======
+The wiki is under construction. _Configuring Java Applet Viewer_ and _Troubleshooting_ are the top priority at the moment.
