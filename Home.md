@@ -4,4 +4,4 @@
 
 Welcome to the W.I.P Java Applet Viewer wiki!
 ======
-The wiki is under construction. _Configuring Java Applet Viewer_ and _Troubleshooting_ are the top priority at the moment.
+The wiki is under construction. [Configuring Java Applet Viewer](https://github.com/WindowsJavaEdition/JavaAppletViewer/wiki/Configuring-Java-Applet-Viewer) and [Troubleshooting](https://github.com/WindowsJavaEdition/JavaAppletViewer/wiki/Troubleshooting) are the top priority at the moment.
