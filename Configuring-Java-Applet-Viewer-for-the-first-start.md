@@ -7,7 +7,7 @@ At the moment there is no automatic setup that does all the work for you. You wi
 |       |
 | ------------- |
 | [Start/Table of contents](#configuring-java-applet-viewer-for-the-first-start)      |
-| [Required Software](#required-software)      |
+| [Required software](#required-software)      |
 | [Configure Java](#configure-java) |
 
 ## Required software
