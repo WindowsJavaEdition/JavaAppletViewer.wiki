@@ -10,6 +10,7 @@ At the moment there is no automatic setup that does all the work for you. You wi
 | [Required software](#required-software)      |
 | [Configure Java](#configure-java) |
 | [Internet Explorer & Internet Options](#internet-explorer--internet-options) |
+| [Finish](#finish) |
 
 ## Required software
 In order to run Java Applet Viewer you need:
@@ -41,7 +42,31 @@ Finalised settings should look something like this:
 ㅤ
 
 
-If everything seems to be alright, then you've configured your Java to work with Java Applet Viewer! Not everything is ready yet so read more. Of course, there are some more optional settings to change in the Java Control Panel, like the `Java Console` or more, but they are not gonna get listed yet.
+If everything seems to be alright, save your changes and then you've configured your Java to work with Java Applet Viewer! Not everything is ready yet so read more. Of course, there are some more optional settings to change in the Java Control Panel, like the `Java Console` or more, but they are not gonna get listed yet.
 
 ## Internet Explorer & Internet Options
+Java Applet Viewer uses an (I believe) embedded on Windows hidden outdated version of Internet Explorer, as it supports Java applets and .NET's `WebBrowser` class uses it, so it was the easiest solution. So, in terms, Java Applet Viewer is actually an undercover web browser. Got too off-topic so let's get back on track.
+
+You're going to need to modify Internet Explorer's settings by going to Control Panel `\Windows\system32\control.exe`, then selecting `Network & Internet`, and opening `Internet Options`. You should get a window that looks like this: (**warning! the following few screenshots have text in Polish inside them since my Windows 10 is in Polish language, this will be changed in the future!**)
+
+<img src="https://user-images.githubusercontent.com/48454166/185516467-a166e98e-54f8-46d1-a511-8ab34bfcc01e.png" width="480">
+
+ㅤ
+
+Go to the `Security` tab, and you want to:
+- Select the `Internet` icon and scroll the `Security level for this zone` scrollbar to `Medium`. This is how this should look:
+
+<img src="https://user-images.githubusercontent.com/48454166/185517086-e2d4acf9-3e26-488e-9090-3e40d956a546.png" width="360">
+
+ㅤ
+
+- Select the `Local intranet` icon, then press the `Custom level...` button, you should then see a new window open. In the list of the newly opened window, search for `Scripting of Java applets` and underneath it, make sure the `Enable` radio button is selected. This is how this should look:
+
+<img src="https://user-images.githubusercontent.com/48454166/185519407-d4d6d34d-1d86-4581-b0f5-b1e1eec8071e.png" width="480">
+
+ㅤ
+
+After all that work, you should be ready to launch Java Applet Viewer!
+
+## Finish
 W.I.P
