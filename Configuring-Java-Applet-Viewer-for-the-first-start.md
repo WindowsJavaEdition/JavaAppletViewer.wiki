@@ -7,11 +7,28 @@ At the moment there is no automatic setup that does all the work for you. You wi
 |       |
 | ------------- |
 | [Start/Table of contents](#configuring-java-applet-viewer-for-the-first-start)      |
+| [Supported Windows versions](#supported-windows-versions)      |
 | [Required software](#required-software)      |
 | [Configure Java](#configure-java) |
 | [Internet Explorer & Internet Options](#internet-explorer--internet-options) |
 | [Finish](#finish) |
 
+## Supported Windows versions
+List of Windows versions supported by Java Applet Viewer:
+- Windows 10 & 11
+- Windows 8 & 8.1
+- Windows 7
+- Windows Server 2008 R2 and later
+- Windows Vista (100% support is not guaranteed)
+- Windows XP (100% support is not guaranteed)
+- Windows Server 2003 and Windows Server 2008 R1 (100% support is not guaranteed)
+
+Below I'm gonna also mention Windows versions that may work with Java Applet Viewer with some kernel modifications (like [KernelEx](http://kernelex.sourceforge.net)) and hackery. Help & support from me on these versions will not be provided.
+- Windows Millenium Edition
+- Windows 2000
+- Windows 98SE
+
+And, of course, the unreleased Windows versions are also not supported.
 ## Required software
 In order to run Java Applet Viewer you need:
 - [Microsoft .NET Framework 3.0 (or later)](https://www.microsoft.com/en-us/download/details.aspx?id=3005 "Download")
@@ -71,4 +88,4 @@ Go to the `Security` tab, and you want to:
 After all that work, you should be ready to launch Java Applet Viewer!
 
 ## Finish
-W.I.P
+After you've done all these steps, you should be able to properly run Java Applet Viewer! I recommend checking out the example applets that I coded for testing if Java Applet Viewer is working. Pressing the `Browse...` button should open an open file dialog with it's directory set to the folder with the examples. If it doesn't, then you can find them in the `examples` folder, located in the root directory of Java Applet Viewer.
