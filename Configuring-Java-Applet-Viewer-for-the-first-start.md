@@ -22,7 +22,8 @@ In order to run Java Applet Viewer you need:
 ## Configure Java
 **After you've installed all the software listed [here](#required-software "Required software"), you need to do some extra configurations to Java.**
 
-**Step 1:** First, open up an build-in in Windows search engine, write in "Configure Java" and open the first result, or go to your Java version's root directory, then go to the `bin` folder and open the `javacpl.exe` file.
+#### Step 1:
+First, open up an build-in in Windows search engine, write in "Configure Java" and open the first result, or go to your Java version's root directory, then go to the `bin` folder and open the `javacpl.exe` file.
 
 You should then see a window that looks like this:
 
@@ -30,7 +31,8 @@ You should then see a window that looks like this:
 
 ㅤ
 
-**Step 2:** Then, go to the `Security` tab and you will need to set these settings:
+#### Step 2:
+Then, go to the `Security` tab and you will need to set these settings:
 - Make sure to check the `Enable Java content for browser and Web Start applications` checkbox.
 - Make the `High` radio button selected in `Security level for applications not on the Exception Site list`
 - In the `Exception Site List`, click the `Edit Site List...` button, then click `Add` and write in `file:/`. Click `Add` again and this time write in `file:\`, press then `OK`. You may need to add websites to there later if you're gonna run applets hosted on the web than locally. 
