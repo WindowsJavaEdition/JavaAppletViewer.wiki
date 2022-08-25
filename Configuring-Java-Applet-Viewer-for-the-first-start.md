@@ -20,8 +20,8 @@ List of Windows versions supported by Java Applet Viewer:
 - Windows 7
 - Windows Server 2008 R2 and later
 - Windows Vista (100% support is not guaranteed)
-- Windows XP (100% support is not guaranteed)
-- Windows Server 2003 and Windows Server 2008 R1 (100% support is not guaranteed)
+- Windows XP SP2 + SP3 (100% support is not guaranteed)
+- Windows Server 2003 SP1 + SP2 and Windows Server 2008 R1 (100% support is not guaranteed)
 
 Below I'm gonna also mention Windows versions that may work with Java Applet Viewer with some kernel modifications (like [KernelEx](http://kernelex.sourceforge.net)) and hackery. Help & support from me on these versions will not be provided.
 - Windows Millenium Edition
